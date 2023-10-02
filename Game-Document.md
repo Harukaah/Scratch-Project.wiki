@@ -1,1 +1,1 @@
-# Welcome to the Mazy wiki!
+### Welcome to the Mazy wiki!
