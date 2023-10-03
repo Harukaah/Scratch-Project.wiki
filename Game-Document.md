@@ -33,3 +33,9 @@ class Program
 * the Mage: Shoots fireballs
 ## Bosses skills:
 * Can divide the maze in half after the boss has less than half of their health
+
+# Map Creation / Environment
+* Tiles are randomly generated everytime the player starts a level and randowly generate game objects.
+
+# Graphics:
+## Background:
