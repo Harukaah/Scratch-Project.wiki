@@ -7,8 +7,8 @@ class Program
     {
         while (work != finished)
         {
-            Console.drinkCoffee();
-            Console.work();
+            Console.DrinkCoffee();
+            Console.Work();
         }
     }
     
