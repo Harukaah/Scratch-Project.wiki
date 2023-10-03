@@ -1,5 +1,5 @@
 # Welcome to the Mazy wiki!
-```C#
+```c#
 
 class Program
    {
