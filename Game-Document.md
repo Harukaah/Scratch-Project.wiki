@@ -42,3 +42,11 @@ class Program
 * the Girl background
 
 ![](https://raw.githubusercontent.com/Harukaah/Scratch-Project/main/Image/Background/BG%20theGirl.png)
+
+* the Reaper background
+
+![](https://github.com/Harukaah/Scratch-Project/blob/main/Image/Background/BG%20theReaper.png)
+
+* the Mage background
+
+![](https://github.com/Harukaah/Scratch-Project/blob/main/Image/Background/BG%20theMage.png)
