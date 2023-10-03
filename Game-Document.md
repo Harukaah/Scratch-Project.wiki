@@ -27,15 +27,17 @@ class Program
 * Grid-based movement
 
 # How to play
-* WASD: Move around 
+* WASD: Move around to collecting crystals and avoid boss attacks
 
+
+![](https://github.com/Harukaah/Scratch-Project/blob/main/Wiki/Mazy%20Move.gif)
 * J: Uses skill points to block enemy attacks and get skill points return when success  
 
 ![](https://github.com/Harukaah/Scratch-Project/blob/main/Wiki/Mazy%20J.gif)
 * K: Uses skill points to teleport through walls
 
 ![](https://github.com/Harukaah/Scratch-Project/blob/main/Wiki/Mazy%20K.gif)
-# Bosses:
+# Bosses
 <img src="https://github.com/Harukaah/Scratch-Project/blob/main/Image/Character/theGirl%20Idle.png" width="500" height="500">
 
 * the Girl
@@ -46,15 +48,4 @@ class Program
 
 * the Reaper
 
-# Team member:
-* the Girl background
-
-![](https://raw.githubusercontent.com/Harukaah/Scratch-Project/main/Image/Background/BG%20theGirl.png)
-
-* the Reaper background
-
-![](https://github.com/Harukaah/Scratch-Project/blob/main/Image/Background/BG%20theReaper.png)
-
-* the Mage background
-
-![](https://github.com/Harukaah/Scratch-Project/blob/main/Image/Background/BG%20theMage.png)
+# Team member
