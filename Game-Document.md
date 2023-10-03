@@ -27,8 +27,12 @@ class Program
 ## Movement:
 * WASD: Movement of the player
 ## Skills and Abilities:
-* J: Uses skill points to block enemy attacks
+* J: Uses skill points to block enemy attacks and get skill points return when success  
+
+![](https://github.com/Harukaah/Scratch-Project/blob/main/Wiki/Mazy%20J.gif)
 * K: Uses skill points to teleport through walls
+
+![](https://github.com/Harukaah/Scratch-Project/blob/main/Wiki/Mazy%20K.gif)
 ## Bosses:
 * the Girl: Shoots grasses and flowers 
 * the Reaper: Shoots swords and has the ability to shoots projectiles in all 4 direction
