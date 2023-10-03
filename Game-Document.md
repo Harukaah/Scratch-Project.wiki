@@ -49,3 +49,7 @@ class Program
 * the Reaper
 
 # Team member
+* Fuse: Video game tester
+* Fuufa: Graphics designer
+* Pai: Programmer
+* Next: Project Manager
