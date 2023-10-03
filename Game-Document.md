@@ -39,3 +39,5 @@ class Program
 
 # Graphics:
 ## Background:
+* the Girl background
+![](https://raw.githubusercontent.com/Harukaah/Scratch-Project/main/Image/Background/BG%20theGirl.png)
