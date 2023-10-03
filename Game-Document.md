@@ -18,33 +18,35 @@ class Program
 
 <a href="https://ibb.co/dfkr1Py"><img src="https://i.ibb.co/kGqxk4F/Screenshot-2023-10-02-194400.png" alt="Screenshot-2023-10-02-194400" border="0"></a>
 
-**Try this game > [Go into the Maze](https://scratch.mit.edu/projects/892089890/)**
+**Try this game (This game design to play in turbo mode only) > [Go into the Maze](https://scratch.mit.edu/projects/892089890/)**
+
 
 # Core Concept
 * Mazy is a single player game where the player need to navigate through the maze while trying to survive bosses. Defeating the boss can be done by collecting crytals which spawns throughout the maze. The player can also use skill points to help with the navigation and protect against the attacks.
+* Maze randomly generate everytime by Depth First Search Algorithm
+* Grid-based movement
 
-# Main Mechanics
-## Movement:
-* WASD: Movement of the player
-## Skills and Abilities:
+# How to play
+* WASD: Move around 
+
 * J: Uses skill points to block enemy attacks and get skill points return when success  
 
 ![](https://github.com/Harukaah/Scratch-Project/blob/main/Wiki/Mazy%20J.gif)
 * K: Uses skill points to teleport through walls
 
 ![](https://github.com/Harukaah/Scratch-Project/blob/main/Wiki/Mazy%20K.gif)
-## Bosses:
-* the Girl: Shoots grasses and flowers 
-* the Reaper: Shoots swords and has the ability to shoots projectiles in all 4 direction
-* the Mage: Shoots fireballs
-## Bosses skills:
-* Can divide the maze in half after the boss has less than half of their health
+# Bosses:
+<img src="https://github.com/Harukaah/Scratch-Project/blob/main/Image/Character/theGirl%20Idle.png" width="500" height="500">
 
-# Map Creation / Environment
-* Tiles are randomly generated everytime the player starts a level and also randomly generate game objects.
+* the Girl
+<img src="https://github.com/Harukaah/Scratch-Project/blob/main/Image/Character/theMageUS.png" width="500" height="500">
 
-# Graphics:
-## Background:
+* the Mage
+<img src="https://github.com/Harukaah/Scratch-Project/blob/main/Image/Character/theReaper%20Idle.png" width="500" height="500">
+
+* the Reaper
+
+# Team member:
 * the Girl background
 
 ![](https://raw.githubusercontent.com/Harukaah/Scratch-Project/main/Image/Background/BG%20theGirl.png)
