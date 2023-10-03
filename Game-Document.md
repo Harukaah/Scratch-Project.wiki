@@ -27,8 +27,9 @@ class Program
 ## Skills and Abilities:
 * J: Uses skill points to block enemy attacks
 * K: Uses skill points to teleport through walls
-## Bosses
+## Bosses:
 * the Girl: Shoots grasses and flowers 
-* the Reaper: Shoots swords and has the ability to divide the maze in half
+* the Reaper: Shoots swords and has the ability to shoots projectiles in all 4 direction
 * the Mage: Shoots fireballs
-## 
+## Bosses skills:
+* Can divide the maze in half after the boss has less than half of their health
