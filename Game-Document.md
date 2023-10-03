@@ -4,3 +4,10 @@
 
 # Core Concept
 ### Mazy is a single player game where the player need to navigate through the maze while trying to survive bosses. Defeating the boss can be done by collecting crytals which spawns throughout the maze. The player can also use skill points to help with the navigation and protect against the attacks.
+
+# Main Mechanics
+## Movement:
+* WASD: Movement of the player
+## Skills and Abilities:
+* J: Uses skill points to block enemy attacks
+* K: Uses skill points to teleport through walls
