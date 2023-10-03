@@ -35,7 +35,7 @@ class Program
 * Can divide the maze in half after the boss has less than half of their health
 
 # Map Creation / Environment
-* Tiles are randomly generated everytime the player starts a level and randowly generate game objects.
+* Tiles are randomly generated everytime the player starts a level and also randomly generate game objects.
 
 # Graphics:
 ## Background:
